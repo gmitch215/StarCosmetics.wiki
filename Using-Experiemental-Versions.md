@@ -1,4 +1,4 @@
-Since all Novaconomy Source Code is open-source, anyone has the ability to use experimental versions of StarCosmetics, if the changes are pushed.
+Since all StarCosmetics Source Code is open-source, anyone has the ability to use experimental versions of StarCosmetics, if the changes are pushed.
 
 # Using the CI
 
@@ -19,7 +19,7 @@ This tutorial requires [Git](https://git-scm.com/) and [Gradle](https://gradle.o
 1.) Download the Repository
 ```bash
 git clone https://github.com/GamerCoder215/StarCosmetics
-cd Novaconomy
+cd StarCosmetics
 ```
 
 2.) Change to the version you want
@@ -33,6 +33,4 @@ gradlew clean build
 ```
 
 The new plugin should be located in `plugin/build/libs`. It should be named `starcosmetics-<version>.jar`. Other JARs are not usable as plugins and are there for other purposes.
-
-# Using the CI
 
